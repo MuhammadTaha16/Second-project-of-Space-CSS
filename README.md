@@ -34,9 +34,4 @@ cd Second-project-of-Space-CSS
 
 This project is for learning purposes only.
 
----
 
-✅ Just create a file called `README.md` in your repo → paste this → commit & push.  
-Your GitHub repo will then show this as the **front page** of your project.  
-
-👉 Do you also want me to give you the **Git commands** to add & push this README into your `space-readme` branch in one go?
